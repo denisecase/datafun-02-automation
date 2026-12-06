@@ -169,7 +169,7 @@ git add -A
 uv run pre-commit run --all-files
 
 # run the module
-uv run python -m datafun.app
+uv run python -m datafun.main
 
 # do chores
 uv run ruff format .

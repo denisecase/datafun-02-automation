@@ -22,7 +22,7 @@ Suggestions:
 Keep the penguins dataset and make the analysis yours
 by selecting a different numeric **measurement** column
 and establishing reasonable thresholds for classification
-while explaining your choices in **app.py**.
+while explaining your choices in **main.py**.
 
 For more challenge, use another appropriate tabular dataset.
 
