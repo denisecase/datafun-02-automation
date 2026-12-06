@@ -1,14 +1,8 @@
 # Project-Specific Instructions
 
-## Phase 4: First Technical Modification
+Use with the [EPIC Workflows](https://applied-python.github.io/epic/).
 
-Make one small technical change.
-Run the project again and see what happens.
-If your change causes an error, read the message, correct the problem,
-and rerun the project.
-You can always revert (CTRL z) changes or return to the example code.
-Follow this debugging process
-until your initial technical modification runs successfully.
+## Perform a First Technical Modification
 
 Suggestions:
 
@@ -17,7 +11,7 @@ Suggestions:
 - Change how many records the while loop processes.
 - Change the wait time between processed records.
 
-## Phase 5: Custom Project
+## Implement a Custom Project (Using These Techniques)
 
 Keep the penguins dataset and make the analysis yours
 by selecting a different numeric **measurement** column
@@ -26,15 +20,10 @@ while explaining your choices in **main.py**.
 
 For more challenge, use another appropriate tabular dataset.
 
-## Professional Communication
+## Communicate Results Professionally
 
-Make sure your repository correctly presents and reflects **your work**.
-Remove educational instructions that are no
-longer needed and verify key areas **showcase your skills**:
-
-- README.md
-- docs/
-- src/
+Remove example instructions that no longer apply,
+so the README, docs/, and src/ present **your work**.
 
 The example projects are MIT licensed.
 You are free to use and modify as you like.
