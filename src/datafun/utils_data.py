@@ -1,4 +1,4 @@
-"""src/datafun/data_utils.py - Utility functions for the project.
+"""src/datafun/utils_data.py - Utility functions for the project.
 
 These functions do the reusable work:
 

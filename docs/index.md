@@ -7,7 +7,7 @@
 
 ## Professional Workflow
 
-Follow the [**EPIC Workflows**](https://applied-python.github.io/epic/)
+Follow the [**EPIC Workflows**](https://professional-analytics.github.io/epic/)
 to get a project like this running on your machine and make it yours.
 
 ## Professional Projects

@@ -1,6 +1,12 @@
 # Project-Specific Instructions
 
-Use with the [EPIC Workflows](https://applied-python.github.io/epic/).
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+
+## Explore the Example Project
+
+Read the project and run it before making any changes.
+Look at the terminal output, any charts, and **project.log**.
+These results are your baseline for comparison.
 
 ## Perform a First Technical Modification
 
@@ -24,6 +30,9 @@ For more challenge, use another appropriate tabular dataset.
 
 Remove example instructions that no longer apply,
 so the README, docs/, and src/ present **your work**.
+
+Run your finished project and commit **project.log**
+as evidence that it ran successfully.
 
 The example projects are MIT licensed.
 You are free to use and modify as you like.

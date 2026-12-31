@@ -8,7 +8,7 @@ OBS: You do not need to read or modify this file.
 """
 
 
-def test_app_runs() -> None:
+def test_main_runs() -> None:
     """Confirm the example module runs without error."""
     from datafun.main import main
 

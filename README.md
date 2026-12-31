@@ -1,6 +1,6 @@
 # datafun-02-automation
 
-[![EPIC Workflows](https://img.shields.io/badge/EPIC--Workflows-epic-green)](https://applied-python.github.io/epic/)
+[![EPIC Workflows](https://img.shields.io/badge/EPIC--Workflows-epic-green)](https://professional-analytics.github.io/epic/)
 [![Python 3.15](https://img.shields.io/badge/python-3.15%2B-blue?logo=python)](./pyproject.toml)
 [![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
 [![ty type checked](https://img.shields.io/badge/ty-type_checked-2F80ED)](https://docs.astral.sh/ty/)
@@ -21,7 +21,7 @@ Each example is a professional Python project.
 
 ## First, Get Ready
 
-Complete [Setup](https://applied-python.github.io/setup/).
+Complete [Setup](https://professional-analytics.github.io/setup/).
 
 ## Project Motivation
 
@@ -72,7 +72,7 @@ Max records to process: 10
 Stream wait seconds: 1
 ```
 
-See [project.log](project.log) for more.
+See your own `project.log` for more.
 
 ## Initial Results
 
@@ -91,17 +91,39 @@ of the selected numeric measurement.
 ## Explore This Project
 
 Follow the
-[E Workflow](https://applied-python.github.io/epic/)
+[E Workflow](https://professional-analytics.github.io/epic/)
 carefully.
 
 Why? Because getting a Python project running your
 machine requires many parts working together -
 and once it runs, it makes everything else possible.
 
+## Run the Project
+
+In a VS Code terminal, in the root project folder:
+
+```shell
+uv run python -m datafun.main
+```
+
+Close any chart windows to continue.
+The command finishes with:
+
+```text
+===================================
+Executed successfully!
+===================================
+```
+
+A new file `project.log` will appear in the root project folder.
+Commit it with your work: it is evidence that your project ran successfully.
+
+For a short list of commands, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Make It Yours
 
 To continue with the
-[EPIC Workflows](https://applied-python.github.io/epic/),
+[EPIC Workflows](https://professional-analytics.github.io/epic/),
 see [Project Instructions](docs/project-instructions.md)
 for a suggested technical modification and custom project ideas.
 
@@ -112,88 +134,6 @@ Sometimes instructions may not quite match your operating system.
 When issues occur, share screenshots, error messages,
 and details about what you tried.
 Working through issues is part of implementing professional projects.
-
-## Success
-
-You should have this project, running on your machine.
-A new file `project.log` will appear in the root project folder
-and running the example script will print out:
-
-```shell
-===================================
-Executed successfully!
-===================================
-```
-
-## Command Reference
-
-The commands below are used in the workflow guide above.
-They are provided here for convenience.
-
-Follow the guide for the **full instructions**.
-
-<details>
-<summary>Show command reference</summary>
-
-### In a machine terminal (open in your `Repos` folder)
-
-Open a machine terminal in your `Repos` folder,
-change directory (cd) into the new folder,
-and run `code .` to open only this example project in VS Code:
-
-```shell
-git clone https://github.com/denisecase/datafun-02-automation
-
-cd datafun-02-automation
-code .
-```
-
-### In a VS Code terminal
-
-These are listed for convenience.
-For best results, follow the detailed instructions in
-[EPIC Workflows](https://applied-python.github.io/epic/).
-
-Use VS Code menu option `Terminal` / `New Terminal` to open a **VS Code terminal**
-in the root project folder.
-Copy each command, paste into your terminal, and hit ENTER,
-to run each command one at a time.
-
-```shell
-uv python install
-uv lock --upgrade
-uv sync
-
-uv run pre-commit install
-uv run pre-commit autoupdate
-
-git add -A
-uv run pre-commit run --all-files
-# repeat if changes were made by pre-commit tasks
-git add -A
-uv run pre-commit run --all-files
-
-# run the module
-uv run python -m datafun.main
-
-# do chores
-uv run ruff format .
-uv run ruff check . --fix
-uv run ty check
-uv run python -m pytest
-uv run python -m zensical build
-
-# save progress as you work
-git add -A
-git commit -m "your message here"
-# repeat if changes were made (try the UP ARROW)
-git add -A
-git commit -m "your message here"
-
-git push -u origin main
-```
-
-</details>
 
 ## Helpful Tips
 
