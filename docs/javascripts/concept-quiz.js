@@ -96,7 +96,8 @@
   function collectConcepts(article) {
     return [...article.querySelectorAll("h3")]
       .map((heading) => ({
-        term: heading.innerText.trim(),
+        // WHY: Remove the ¶ link mark that Zensical adds to headings.
+        term: heading.innerText.replace("¶", "").trim(),
         explanation: getNarrativeText(heading),
       }))
       .filter(
