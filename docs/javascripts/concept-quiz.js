@@ -175,6 +175,8 @@
       question.answers.forEach((answer) => {
         const button = document.createElement("button");
         button.type = "button";
+        // WHY: Use the theme's button style so answers look clickable.
+        button.className = "md-button";
         button.textContent = answer.term;
 
         button.addEventListener("click", () => {
@@ -194,6 +196,13 @@
 
           choices.querySelectorAll("button").forEach((choice) => {
             choice.disabled = true;
+            choice.style.cursor = "default";
+            // WHY: Fill in the correct answer after a choice is made.
+            if (choice.textContent === question.correctTerm) {
+              // WHY: Set the colors here so they show in every theme, light or dark.
+              choice.style.backgroundColor = "#4051b5";
+              choice.style.color = "#ffffff";
+            }
           });
 
           if (answered === questions.length) {
@@ -235,6 +244,7 @@
 
     const startButton = document.createElement("button");
     startButton.type = "button";
+    startButton.className = "md-button";
     startButton.textContent = "Click here to practice concepts";
     startButton.setAttribute("aria-expanded", "false");
 
