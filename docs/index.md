@@ -57,3 +57,28 @@ Replace this with a description of what you expected would happen.
 Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
+
+## Custom Project
+
+Complete the sections that fit this project.
+Leave the others for later.
+
+### Question
+
+Replace this with the question you wanted to answer.
+
+### Data
+
+Replace this with a description of your data and where it came from.
+
+### Process
+
+Replace this with the steps you used to prepare and analyze the data.
+
+### Results
+
+Replace this with your main result. Include a chart or table.
+
+### What It Means
+
+Replace this with what the result tells you and what you would ask next.
